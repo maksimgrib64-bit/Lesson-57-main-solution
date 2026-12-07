@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Project task 01/Project task 01.vcxproj" />
+  <Project Path="Project task 02/Project task 02.vcxproj" />
+  <Project Path="Project task 03/Project task 03.vcxproj" />
+  <Project Path="Project task 04/Project task 04.vcxproj" />
+</Solution>
